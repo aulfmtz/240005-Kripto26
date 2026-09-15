@@ -48,7 +48,10 @@ Program berjalan secara interaktif menggunakan *looping* menu utama (`while True
 ```bash
 python hillcipher.py
 ```
+
+Lokasi file program: `Hill-Cipher/hillcipher.py`
+
 ## Screenshoot Hasil Running Program
-Test 1 ![Test 1](../Test1.png)
-Test 2![Test 2](../Test2.png)
-Test 3![Test 3](../Test3.png)
+Test 1 ![Test 1](Test1.png)
+Test 2 ![Test 2](Test2.png)
+Test 3 ![Test 3](Test3.png)
